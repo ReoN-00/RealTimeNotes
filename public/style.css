@@ -1,0 +1,77 @@
+body {
+  font-family: "Inter", "Helvetica", sans-serif;
+  background: linear-gradient(135deg, #e8f0ff 0%, #ffffff 100%);
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #333;
+}
+
+h2 {
+  margin-bottom: 10px;
+  font-size: 28px;
+  font-weight: 600;
+  color: #2d3e50;
+  text-align: center;
+  letter-spacing: 0.5px;
+}
+
+#status {
+  margin-bottom: 8px;
+  padding: 6px 12px;
+  background: #eef6ff;
+  color: #2c5aa0;
+  border-radius: 8px;
+  font-size: 14px;
+  box-shadow: 0 2px 4px rgba(0, 100, 200, 0.1);
+}
+
+#typing {
+  height: 20px;
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #777;
+  font-style: italic;
+  transition: 0.2s;
+}
+
+#editor {
+  width: 700px;
+  max-width: 90vw;
+  height: 360px;
+
+  padding: 18px;
+  font-size: 18px;
+  line-height: 1.5;
+
+  background: #ffffff;
+  border: none;
+  border-radius: 14px;
+
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.15);
+  outline: none;
+  resize: none;
+
+  transition: box-shadow 0.25s ease, transform 0.1s ease;
+}
+
+#editor:focus {
+  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.2);
+  transform: translateY(-1px);
+}
+
+#editor::-webkit-scrollbar {
+  width: 8px;
+}
+#editor::-webkit-scrollbar-track {
+  background: #f0f0f0;
+  border-radius: 8px;
+}
+#editor::-webkit-scrollbar-thumb {
+  background: #b3b3b3;
+  border-radius: 8px;
+}
+#editor::-webkit-scrollbar-thumb:hover {
+  background: #8e8e8e;
+}
